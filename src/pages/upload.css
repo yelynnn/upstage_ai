@@ -1,0 +1,222 @@
+Dashboard에서 쓰던 버튼/카드 스타일과 최대한 톤 맞춤 :root {
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --line: #e5e7eb;
+  --primary: #4f46e5;
+  --soft: #eef2ff;
+  --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  --r: 16px;
+}
+
+.upPage {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  padding: 18px;
+}
+.upHeader {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+}
+.upTitle {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 950;
+}
+.upSub {
+  margin: 6px 0 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.upGrid {
+  max-width: 1200px;
+  margin: 14px auto 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  box-shadow: var(--shadow);
+}
+.upCard {
+  padding: 14px;
+  min-height: 520px;
+}
+.cardTitle {
+  font-weight: 950;
+  margin-bottom: 10px;
+}
+
+.field {
+  margin-top: 12px;
+}
+.label {
+  display: block;
+  font-weight: 900;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.input {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  outline: none;
+}
+.input:focus {
+  border-color: #b9c2ff;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.08);
+}
+
+.file {
+  width: 100%;
+}
+.hint {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.warn {
+  margin-top: 12px;
+  color: #b42318;
+  font-size: 12px;
+}
+
+.btnRow {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  border: 1px solid transparent;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-weight: 950;
+  cursor: pointer;
+}
+.btnPrimary {
+  background: var(--primary);
+  color: #fff;
+}
+.btnPrimary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.btnGhost {
+  background: #fff;
+  border-color: var(--line);
+  color: var(--text);
+}
+.btnGhost:hover {
+  background: #f8fafc;
+}
+
+.empty {
+  margin-top: 80px;
+  text-align: center;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.resultBanner {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  border-radius: 14px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  background: #f8fafc;
+}
+.resultBanner.ok {
+  background: #ecfdf3;
+  border-color: #b7f0d0;
+}
+.resultBanner.bad {
+  background: #fef3f2;
+  border-color: #fecaca;
+}
+
+.resultBadge {
+  min-width: 52px;
+  text-align: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 950;
+  background: var(--soft);
+  color: var(--primary);
+  border: 1px solid #dde3ff;
+}
+.resultText {
+  font-size: 13px;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.panel {
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+}
+.panelTitle {
+  font-weight: 950;
+  font-size: 13px;
+}
+
+.chips {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chip {
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: #f8fafc;
+  color: var(--text);
+  font-weight: 900;
+  font-size: 12px;
+}
+
+.roadmap {
+  margin: 10px 0 0 18px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@media (max-width: 960px) {
+  .upGrid {
+    grid-template-columns: 1fr;
+  }
+  .upCard {
+    min-height: auto;
+  }
+}
+.resultText {
+  white-space: pre-line;
+}
+.chipBtn {
+  cursor: pointer;
+}
+.chipBtn:hover {
+  filter: brightness(0.98);
+}

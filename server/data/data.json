@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "user": {
+    "id": "u1",
+    "name": "김예린님",
+    "grade": "고1",
+    "course": "공통수학(현행)"
+  },
+  "attempts": [
+    {
+      "id": "4cc5a7de-cd20-48cd-82e3-8abb8a64e856",
+      "createdAt": 1769754086834,
+      "date": "2026.01.30",
+      "isCorrect": true,
+      "oneLine": "정답을 정확히 도출함",
+      "unitHint": "unknown",
+      "linkedConcepts": [
+        "연산 순서",
+        "방정식 풀이",
+        "함수값 구하기"
+      ],
+      "roadmap": [
+        "5분: 문제 읽고 핵심 요구 파악",
+        "5분: 관련 개념(연산 순서, 방정식 풀이) 복습",
+        "5분: 풀이 전략 세우고 계산 수행",
+        "5분: 정답 확인 및 검토"
+      ]
+    },
+    {
+      "id": "938a9ef0-d274-438a-91d8-f453df2c3354",
+      "createdAt": 1769753923791,
+      "date": "2026.01.30",
+      "isCorrect": true,
+      "oneLine": "정답을 맞췄습니다.",
+      "unitHint": "General Mathematics",
+      "linkedConcepts": [
+        "덧셈",
+        "정수 연산",
+        "대수"
+      ],
+      "roadmap": [
+        "5분: 문제 읽고 핵심 파악",
+        "5분: 연산 순서 검토",
+        "5분: 계산 수행",
+        "5분: 답 검증"
+      ]
+    }
+  ],
+  "practiceLogs": [
+    {
+      "id": "53e886cc-6c01-4c14-9378-4094c05f791f",
+      "date": "2026.01.30",
+      "createdAt": 1769755574263,
+      "concept": "정수 연산",
+      "correct": 2,
+      "total": 2,
+      "progressAfter": 40
+    },
+    {
+      "id": "14a9c62e-9821-42d0-8401-c2e0e33a4b5a",
+      "date": "2026.01.30",
+      "createdAt": 1769755549731,
+      "concept": "덧셈",
+      "correct": 2,
+      "total": 2,
+      "progressAfter": 40
+    }
+  ],
+  "concepts": {
+    "덧셈": {
+      "name": "덧셈",
+      "unit": "수와 연산",
+      "kind": "현행",
+      "prerequisites": [
+        "자연수와 정수",
+        "유리수와 실수"
+      ],
+      "progress": 40,
+      "last": "2026.01.30",
+      "timesPracticed": 1
+    },
+    "정수 연산": {
+      "name": "정수 연산",
+      "unit": "수와 연산",
+      "kind": "현행",
+      "prerequisites": [
+        "기초 연산",
+        "수와 연산"
+      ],
+      "progress": 40,
+      "last": "2026.01.30",
+      "timesPracticed": 1
+    },
+    "대수": {
+      "name": "대수",
+      "unit": "다항식과 방정식과 부등식",
+      "kind": "현행",
+      "prerequisites": [
+        "기초 수학",
+        "수와 연산"
+      ],
+      "progress": 0,
+      "last": "-",
+      "timesPracticed": 0
+    },
+    "연산 순서": {
+      "name": "연산 순서",
+      "unit": "함수",
+      "kind": "연계",
+      "prerequisites": [],
+      "progress": 0,
+      "last": "-",
+      "timesPracticed": 0
+    },
+    "방정식 풀이": {
+      "name": "방정식 풀이",
+      "unit": "방정식과 부등식",
+      "kind": "현행",
+      "prerequisites": [
+        "다항식",
+        "함수"
+      ],
+      "progress": 0,
+      "last": "-",
+      "timesPracticed": 0
+    },
+    "함수값 구하기": {
+      "name": "함수값 구하기",
+      "unit": "함수",
+      "kind": "현행",
+      "prerequisites": [
+        "함수의 정의",
+        "함수의 그래프"
+      ],
+      "progress": 0,
+      "last": "-",
+      "timesPracticed": 0
+    }
+  }
+}
